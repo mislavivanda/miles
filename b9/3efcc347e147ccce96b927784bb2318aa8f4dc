@@ -1,0 +1,21 @@
+docs/user-guide/sandbox-providers.md
+  s_d3adb26ab8d5e2::t_04bbee6b926173 86-100
+examples/experimental/harbor/README.md
+  s_d3adb26ab8d5e2::t_0564a4429c1039 33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b93efcc347e147ccce96b927784bb2318aa8f4dc",
+  "prompts": {},
+  "sessions": {
+    "s_d3adb26ab8d5e2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d3318c2ecffe6hbksi2m2wEgcO",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
