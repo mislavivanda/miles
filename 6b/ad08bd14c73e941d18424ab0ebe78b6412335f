@@ -1,0 +1,19 @@
+examples/experimental/hud/daytona_runtime.py
+  s_d3adb26ab8d5e2::t_e088020a6f5147 139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6bad08bd14c73e941d18424ab0ebe78b6412335f",
+  "prompts": {},
+  "sessions": {
+    "s_d3adb26ab8d5e2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d3318c2ecffe6hbksi2m2wEgcO",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
