@@ -1,0 +1,36 @@
+tests/fast/examples/experimental/hud/test_daytona_runtime.py
+  s_d3adb26ab8d5e2::t_45b86e4f64bcf1 1-254
+  s_d3adb26ab8d5e2::t_2cdd416dfc9f55 255-258
+examples/experimental/hud/daytona_runtime.py
+  s_d3adb26ab8d5e2::t_9da3eb4e0779ec 1-148
+examples/experimental/hud/README.md
+  s_d3adb26ab8d5e2::t_c5bad914469441 27,49,84-85,87-88
+examples/experimental/hud/rollout.py
+  s_d3adb26ab8d5e2::t_278852f27909cf 45,88-89,95
+examples/experimental/hud/run_hud2048.py
+  s_d3adb26ab8d5e2::t_7d2e85296bc084 32,50-57,61-63,120-123
+tests/fast/examples/experimental/hud/test_hud_generate_contract.py
+  s_d3adb26ab8d5e2::t_ce2e017e06ca1e 17
+tests/fast/examples/experimental/hud/test_launch_constraints.py
+  s_d3adb26ab8d5e2::t_c77a191e5c157a 6,53-66
+tests/fast/launch_scripts/test_explicit_example_cli.py
+  s_d3adb26ab8d5e2::t_e3dfcd208c4888 14-15,49,51
+tests/fast/utils/args/test_example_hook_registration.py
+  s_d3adb26ab8d5e2::t_29eedfb42396db 29,35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "89d11b629d0b203acdd7a74feae5667991bf0088",
+  "prompts": {},
+  "sessions": {
+    "s_d3adb26ab8d5e2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d3318c2ecffe6hbksi2m2wEgcO",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
